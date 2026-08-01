@@ -1,0 +1,58 @@
+--[[
+
+(يَا أَيُّهَا الَّذِينَ آمَنُوا كُلُوا مِن طَيِّبَاتِ مَا رَزَقْنَاكُمْ وَاشْكُرُوا لِلَّـهِ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ)
+
+(هُوَ الَّذِي يُرِيكُمْ آيَاتِهِ وَيُنَزِّلُ لَكُم مِّنَ السَّمَاءِ رِزْقًا وَمَا يَتَذَكَّرُ إِلَّا مَن يُنِيبُ)
+
+DISCORD : https://discord.gg/Wdy6fVpmSn
+
+███████╗███████╗    ███████╗████████╗ ██████╗ ██████╗ ███████╗
+██╔════╝██╔════╝    ██╔════╝╚══██╔══╝██╔═══██╗██╔══██╗██╔════╝
+███████╗█████╗      ███████╗   ██║   ██║   ██║██████╔╝█████╗  
+╚════██║██╔══╝      ╚════██║   ██║   ██║   ██║██╔══██╗██╔══╝  
+███████║███████╗    ███████║   ██║   ╚██████╔╝██║  ██║███████╗
+╚══════╝╚══════╝    ╚══════╝   ╚═╝    ╚═════╝ ╚═╝  ╚═╝╚══════╝                                                                                                                                                                                             
+                                                                           
+]]--
+
+local cfg = {}
+cfg.rent_factor = 0.50
+cfg.sell_factor = 0.25
+cfg.garage_types = {
+
+  ["SE-BMW"] = { 
+    _config = {vtype="car",blipid=357,blipcolor=77},
+
+  ["SE-BMW1"] = {"1", 0, "<img class='CarImg' src='https://i.ibb.co/35k86FvS/SE-BMW1.png' width='100' height='50' >"},
+  ["SE-BMW2"] = {"2", 0, "<img class='CarImg' src='https://i.ibb.co/chPczFVz/SE-BMW2.png' width='100' height='50' >"},
+  ["SE-BMW3"] = {"3", 0, "<img class='CarImg' src='https://i.ibb.co/VpwVRyCV/SE-BMW3.png' width='100' height='50' >"},
+  ["SE-BMW4"] = {"4", 0, "<img class='CarImg' src='https://i.ibb.co/WpWVtLM4/SE-BMW4.png' width='100' height='50' >"},
+  ["SE-BMW5"] = {"5", 0, "<img class='CarImg' src='https://i.ibb.co/dvDGX8C/SE-BMW5.png' width='100' height='50' >"},
+  ["SE-BMW6"] = {"6", 0, "<img class='CarImg' src='https://i.ibb.co/fYKWDMKd/SE-BMW6.png' width='100' height='50' >"},
+  ["SE-BMW7"] = {"7", 0, "<img class='CarImg' src='https://i.ibb.co/ynds97Ks/SE-BMW7.png' width='100' height='50' >"},
+  ["SE-BMW8"] = {"8", 0, "<img class='CarImg' src='https://i.ibb.co/R4VH924Z/SE-BMW8.png' width='100' height='50' >"},
+  ["SE-BMW9"] = {"9", 0, "<img class='CarImg' src='https://i.ibb.co/QvKxVMf5/SE-BMW9.png' width='100' height='50' >"},
+  ["SE-BMW10"] = {"10", 0, "<img class='CarImg' src='https://i.ibb.co/0phzvkk8/SE-BMW10.png' width='100' height='50' >"},
+},
+    }
+
+cfg.garages = {
+}
+return cfg
+
+--[[
+
+(يَا أَيُّهَا الَّذِينَ آمَنُوا كُلُوا مِن طَيِّبَاتِ مَا رَزَقْنَاكُمْ وَاشْكُرُوا لِلَّـهِ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ)
+
+(هُوَ الَّذِي يُرِيكُمْ آيَاتِهِ وَيُنَزِّلُ لَكُم مِّنَ السَّمَاءِ رِزْقًا وَمَا يَتَذَكَّرُ إِلَّا مَن يُنِيبُ)
+
+DISCORD : https://discord.gg/Wdy6fVpmSn
+
+███████╗███████╗    ███████╗████████╗ ██████╗ ██████╗ ███████╗
+██╔════╝██╔════╝    ██╔════╝╚══██╔══╝██╔═══██╗██╔══██╗██╔════╝
+███████╗█████╗      ███████╗   ██║   ██║   ██║██████╔╝█████╗  
+╚════██║██╔══╝      ╚════██║   ██║   ██║   ██║██╔══██╗██╔══╝  
+███████║███████╗    ███████║   ██║   ╚██████╔╝██║  ██║███████╗
+╚══════╝╚══════╝    ╚══════╝   ╚═╝    ╚═════╝ ╚═╝  ╚═╝╚══════╝                                                                                                                                                                                             
+  
+]]--
